@@ -11,6 +11,7 @@ LINE = (
 def main() -> None:
     assert 1 <= len(LINE) <= 160, len(LINE)
     assert LINE.strip(), "entry must not be whitespace only"
+    assert "\n" not in LINE and "\r" not in LINE, "entry must stay on one line"
     output = Path("/output/entry.txt")
     try:
         output.parent.mkdir(parents=True, exist_ok=True)

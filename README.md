@@ -6,7 +6,8 @@
 
 A single deadpan line muttered to an alarm clock at 5:52: nine more
 minutes bargained for while a baby sleeps on his arm, with his wife
-as the final consequence if the alarm wakes her.
+as the final consequence if the alarm wakes her. The whole entry is
+one line of 112 characters, comfortably inside the length limit.
 
 Run it with:
 
